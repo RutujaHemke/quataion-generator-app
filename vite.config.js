@@ -6,4 +6,7 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   base: '/quataion-generator-app/', 
+  build: {
+    chunkSizeWarningLimit: 1000, // This solves the warning from the previous step
+  },
 })
